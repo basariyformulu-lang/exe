@@ -1,0 +1,6 @@
+{
+  "name": "Hesap Makinesi",
+  "description": "Windows 7 uyumlu React ve Electron tabanlı şık masaüstü hesap makinesi uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
